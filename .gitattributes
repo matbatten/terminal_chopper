@@ -1,0 +1,9 @@
+# Default: treat as text, normalise to LF in repo
+* text=auto
+
+# Shell scripts must keep LF in the working tree so they run correctly
+# on Linux hosts after scp/clone from Windows
+*.sh text eol=lf
+
+# PowerShell stays CRLF on Windows to match native editor defaults
+*.ps1 text eol=crlf
