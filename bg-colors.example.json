@@ -1,0 +1,12 @@
+{
+  "_note_format": "Colors are 6-digit hex RGB strings like '#RRGGBB'. Windows Terminal also accepts '#RGB' or 'rgb:RR/GG/BB' but stick with 6-digit hex.",
+  "_note_readability": "Keep values VERY dark (near black) so text stays readable. Good range: #050505 to #181818 with one channel slightly higher.",
+  "_note_match": "'match' uses shell-glob wildcards (* and ?), NOT regex. Checked against the resolved IPv4 first, then the hostname (after ~/.ssh/config aliases).",
+  "_note_order": "First matching rule wins — put more specific rules before wildcards.",
+  "rules": [
+    { "match": "10.0.1.*",     "color": "#120000", "label": "prod-red" },
+    { "match": "10.0.2.*",     "color": "#121200", "label": "staging-yellow" },
+    { "match": "192.168.1.50", "color": "#001200", "label": "home-lab-green" },
+    { "match": "*.internal",   "color": "#0a0a12", "label": "internal-blue" }
+  ]
+}

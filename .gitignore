@@ -1,0 +1,12 @@
+# Real config — contains private IPs and per-machine mappings
+bg-colors.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+*.swp
+*.swo
+.vscode/
+.idea/
